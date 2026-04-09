@@ -1,4 +1,3 @@
-# c_ProgramacionInteligente
 # 🚀 c_ProgramacionInteligente
 
 <p align="center">
